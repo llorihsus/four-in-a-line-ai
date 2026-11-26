@@ -1,0 +1,373 @@
+Decide who will move first ([1] Player or [2] Opponent) : 1
+
+How many seconds should the computer be allowed to think about its moves? : 1
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - - - - - - - 
+D - - - - - - - - 
+E - - - - - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : D4
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - - - - - - - 
+D - - - O - - - - 
+E - - - - - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+6
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X - - - - - 
+D - - - O - - - - 
+E - - - - - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : C4
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X O - - - - 
+D - - - O - - - - 
+E - - - - - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+6
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X O - - - - 
+D - - - O - - - - 
+E - - - X - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : D3
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X O - - - - 
+D - - O O - - - - 
+E - - - X - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+6
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X O - - - - 
+D - - O O X - - - 
+E - - - X - - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : E5
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - - - - - - 
+C - - X O - - - - 
+D - - O O X - - - 
+E - - - X O - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D - - O O X - - - 
+E - - - X O - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : D2
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D - O O O X - - - 
+E - - - X O - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E - - - X O - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : E2
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E - O - X O - - - 
+F - - - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+4
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E - O - X O - - - 
+F - X - - - - - - 
+G - - - - - - - - 
+H - - - - - - - - 
+
+Choose your next move : G3
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E - O - X O - - - 
+F - X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F - X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : F1
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B - - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+4
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X - - X - - - - 
+C - - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : C1
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X - - X - - - - 
+C O - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X - - X X - - - 
+C O - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : B6
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X - - X X O - - 
+C O - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X - - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X - - X X O - - 
+C O - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : B2
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X O - X X O - - 
+C O - X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+6
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X O - X X O - - 
+C O X X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - - - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : F5
+
+  1 2 3 4 5 6 7 8 
+A - - - - - - - - 
+B X O - X X O - - 
+C O X X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - X - - - 
+B X O - X X O - - 
+C O X X O - - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : C5
+
+  1 2 3 4 5 6 7 8 
+A - - - - X - - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - - - - - 
+H - - - - - - - - 
+
+Choose your next move : G5
+
+  1 2 3 4 5 6 7 8 
+A - - - - X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - O - - - 
+H - - - - - - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - - X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O - O - - - 
+H - - - - X - - - 
+
+Choose your next move : G4
+
+  1 2 3 4 5 6 7 8 
+A - - - - X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O O O - - - 
+H - - - - X - - - 
+
+5
+  1 2 3 4 5 6 7 8 
+A - - - X X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O O O - - - 
+H - - - - X - - - 
+
+Choose your next move : G6
+
+  1 2 3 4 5 6 7 8 
+A - - - X X X - - 
+B X O - X X O - - 
+C O X X O O - - - 
+D X O O O X - - - 
+E X O - X O - - - 
+F O X X - O - - - 
+G - - O O O O - - 
+H - - - - X - - - 
+
+You win!
+Game Over!
